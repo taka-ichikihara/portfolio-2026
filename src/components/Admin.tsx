@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { Outlet, Link, useLocation } from 'react-router-dom';
+import { Link, useLocation, useOutlet } from 'react-router-dom';
 import PostList from './PostList';
 import CaseList from './CaseList';
 import { Case } from './Case';
@@ -7,6 +7,7 @@ import { getCases } from '../lib/content';
 
 const Admin: React.FC = () => {
   const location = useLocation();
+  const outlet = useOutlet(); // add/edit form, when a child route is open
   const [activeTab, setActiveTab] = useState<'posts' | 'cases'>('cases');
   const [cases, setCases] = useState<Case[]>([]);
   const [loadingCases, setLoadingCases] = useState(true);
@@ -26,19 +27,43 @@ const Admin: React.FC = () => {
     fetchCases();
   }, [fetchCases, location.pathname]);
 
+  // Forms open at the top of the page; returning keeps the tab you came from.
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    if (/\/admin\/(add-post|edit-post)/.test(location.pathname)) setActiveTab('posts');
+    else if (/\/admin\/(add|edit)(\/|$)/.test(location.pathname)) setActiveTab('cases');
+  }, [location.pathname]);
+
+  const header = (
+    <div className="flex justify-between items-center mb-4">
+      <div>
+        <h1>Área Administrativa</h1>
+        <p className="text-sm text-gray-500">
+          Local: salva em <code>public/data/*.json</code> e <code>public/images/</code>. Faça o deploy para publicar.
+        </p>
+      </div>
+      <Link to="/" className="bg-gray-500 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded">
+        Ver site
+      </Link>
+    </div>
+  );
+
+  // With a form open, show only the form instead of rendering it below the whole list.
+  if (outlet) {
+    return (
+      <div className="container mx-auto p-4 m-20">
+        {header}
+        <Link to="/admin" className="inline-block mb-4 bg-gray-200 hover:bg-gray-300 text-gray-800 py-2 px-4 rounded">
+          ← Voltar para a lista
+        </Link>
+        <div className="bg-white rounded-lg p-4">{outlet}</div>
+      </div>
+    );
+  }
+
   return (
     <div className="container mx-auto p-4 m-20">
-      <div className="flex justify-between items-center mb-4">
-        <div>
-          <h1>Área Administrativa</h1>
-          <p className="text-sm text-gray-500">
-            Local: salva em <code>public/data/*.json</code> e <code>public/images/</code>. Faça o deploy para publicar.
-          </p>
-        </div>
-        <Link to="/" className="bg-gray-500 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded">
-          Ver site
-        </Link>
-      </div>
+      {header}
 
       {/* Abas de navegação */}
       <div className="mb-4">
@@ -79,7 +104,7 @@ const Admin: React.FC = () => {
         </div>
       )}
 
-      <Outlet />
+
     </div>
   );
 };
