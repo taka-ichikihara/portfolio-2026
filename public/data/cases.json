@@ -1,1 +1,520 @@
-[]
+[
+  {
+    "title": "Clawdia",
+    "image": "/images/cases/clawdia/portfolio_clawdia.jpg",
+    "category": "A definir",
+    "client": "Clawdia",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/clawdia/1-projetos-clawdia-a.jpg",
+      "/images/cases/clawdia/1-projetos-clawdia-b.jpg",
+      "/images/cases/clawdia/1-projetos-clawdia-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "clawdia",
+    "likesCount": 0,
+    "id": "88dd5614-40d9-47f1-8ea7-ce8555d1aa5d",
+    "created_at": "2026-12-08T12:00:00.000Z"
+  },
+  {
+    "title": "Omiyage",
+    "image": "/images/cases/omiyage/header.jpg",
+    "category": "A definir",
+    "client": "Omiyage",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/omiyage/2-projetos-omiyage-b.jpg",
+      "/images/cases/omiyage/2-projetos-omiyage-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "omiyage",
+    "likesCount": 0,
+    "id": "7f630d69-b208-447c-b3c5-f74b3924e9c8",
+    "created_at": "2026-12-08T11:59:00.000Z"
+  },
+  {
+    "title": "Inbox",
+    "image": "/images/cases/inbox/portfolio_inbox.jpg",
+    "category": "A definir",
+    "client": "Inbox",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/inbox/3-projetos-inbox-a.jpg",
+      "/images/cases/inbox/3-projetos-inbox-b.jpg",
+      "/images/cases/inbox/3-projetos-inbox-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "inbox",
+    "likesCount": 0,
+    "id": "1faf1e7a-50f2-4d4f-a92d-8534308a0cea",
+    "created_at": "2026-12-08T11:58:00.000Z"
+  },
+  {
+    "title": "Blog JB",
+    "image": "/images/cases/jbblog/portfolio_blogjb.jpg",
+    "category": "A definir",
+    "client": "Blog JB",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/jbblog/4-projetos-blogjb-a.jpg",
+      "/images/cases/jbblog/4-projetos-blogjb-b.jpg",
+      "/images/cases/jbblog/4-projetos-blogjb-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "jbblog",
+    "likesCount": 0,
+    "id": "0e5893e9-54dc-49b7-8f75-734010afff2e",
+    "created_at": "2026-12-08T11:57:00.000Z"
+  },
+  {
+    "title": "Central",
+    "image": "/images/cases/central/portfolio_central.jpg",
+    "category": "A definir",
+    "client": "Central",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/central/5-projetos-central-a.jpg",
+      "/images/cases/central/5-projetos-central-b.jpg",
+      "/images/cases/central/5-projetos-central-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "central",
+    "likesCount": 0,
+    "id": "8406001a-c442-4931-92a9-2f5cbdf5ca96",
+    "created_at": "2026-12-08T11:56:00.000Z"
+  },
+  {
+    "title": "Blog Biz",
+    "image": "/images/cases/blogbiz/portfolio_bizrev.jpg",
+    "category": "A definir",
+    "client": "Blog Biz",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/blogbiz/6-projetos-biz-a.jpg",
+      "/images/cases/blogbiz/6-projetos-biz-b.jpg",
+      "/images/cases/blogbiz/6-projetos-biz-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "blogbiz",
+    "likesCount": 0,
+    "id": "7602cbe1-45b2-4851-a508-ec30c783202e",
+    "created_at": "2026-12-08T11:55:00.000Z"
+  },
+  {
+    "title": "Jedha",
+    "image": "/images/cases/jedha/portfolio_jedha.jpg",
+    "category": "A definir",
+    "client": "Jedha",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/jedha/7-projetos-jedha-a.jpg",
+      "/images/cases/jedha/7-projetos-jedha-b.jpg",
+      "/images/cases/jedha/7-projetos-jedha-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "jedha",
+    "likesCount": 0,
+    "id": "b9446912-c9a0-4e2c-914b-c1cc7d763a1b",
+    "created_at": "2026-12-08T11:54:00.000Z"
+  },
+  {
+    "title": "Loucos",
+    "image": "/images/cases/loucos/portfolio_loucos.jpg",
+    "category": "A definir",
+    "client": "Loucos",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/loucos/8-projetos-loucos-a.jpg",
+      "/images/cases/loucos/8-projetos-loucos-b.jpg",
+      "/images/cases/loucos/8-projetos-loucos-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "loucos",
+    "likesCount": 0,
+    "id": "0f412272-b305-4845-883e-885b6b98cbfb",
+    "created_at": "2026-12-08T11:53:00.000Z"
+  },
+  {
+    "title": "120",
+    "image": "/images/cases/centoevinte/portfolio_120.jpg",
+    "category": "A definir",
+    "client": "120",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/centoevinte/9-projetos-120-a.jpg",
+      "/images/cases/centoevinte/9-projetos-120-b.jpg",
+      "/images/cases/centoevinte/9-projetos-120-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "centoevinte",
+    "likesCount": 0,
+    "id": "b5f38d6d-1468-46ee-979c-d2b69c77254d",
+    "created_at": "2026-12-08T11:52:00.000Z"
+  },
+  {
+    "title": "4Truck",
+    "image": "/images/cases/4truck/portfolio_4truck.jpg",
+    "category": "A definir",
+    "client": "4Truck",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/4truck/10-projetos-4truck-a.jpg",
+      "/images/cases/4truck/10-projetos-4truck-b.jpg",
+      "/images/cases/4truck/10-projetos-4truck-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "4truck",
+    "likesCount": 0,
+    "id": "7dad9313-6d22-4fd7-8c80-1cd23ba2c345",
+    "created_at": "2026-12-08T11:51:00.000Z"
+  },
+  {
+    "title": "Talante",
+    "image": "/images/cases/talante/portfolio_talante.jpg",
+    "category": "A definir",
+    "client": "Talante",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/talante/11-projetos-talante-a.jpg",
+      "/images/cases/talante/11-projetos-talante-b.jpg",
+      "/images/cases/talante/11-projetos-talante-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "talante",
+    "likesCount": 0,
+    "id": "ce5606d6-8ed0-4d03-89cc-b2ef74cf2291",
+    "created_at": "2026-12-08T11:50:00.000Z"
+  },
+  {
+    "title": "Cynthia",
+    "image": "/images/cases/cynthia/portfolio_cynthia.jpg",
+    "category": "A definir",
+    "client": "Cynthia",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/cynthia/12-projetos-cynthia-a.jpg",
+      "/images/cases/cynthia/12-projetos-cynthia-b.jpg",
+      "/images/cases/cynthia/12-projetos-cynthia-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "cynthia",
+    "likesCount": 0,
+    "id": "f84a714d-7ae8-4788-9945-b949dfe9fa6b",
+    "created_at": "2026-12-08T11:49:00.000Z"
+  },
+  {
+    "title": "Softprene",
+    "image": "/images/cases/softprene/portfolio_softprene.jpg",
+    "category": "A definir",
+    "client": "Softprene",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/softprene/13-projetos-softprene-a.jpg",
+      "/images/cases/softprene/13-projetos-softprene-b.jpg",
+      "/images/cases/softprene/13-projetos-softprene-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "softprene",
+    "likesCount": 0,
+    "id": "465c4813-eb50-4e1c-bc15-d7aa29d3d0e1",
+    "created_at": "2026-12-08T11:48:00.000Z"
+  },
+  {
+    "title": "Dra. Tatiana",
+    "image": "/images/cases/drtatiana/portfolio_tatiana.jpg",
+    "category": "A definir",
+    "client": "Dra. Tatiana",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/drtatiana/14-projetos-dratatiana-a.jpg",
+      "/images/cases/drtatiana/14-projetos-dratatiana-b.jpg",
+      "/images/cases/drtatiana/14-projetos-dratatiana-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "drtatiana",
+    "likesCount": 0,
+    "id": "4cc5d180-a8a7-4cf5-8479-76baae28a34e",
+    "created_at": "2026-12-08T11:47:00.000Z"
+  },
+  {
+    "title": "Gdiscom",
+    "image": "/images/cases/gdiscom/portfolio_gdiscom.jpg",
+    "category": "A definir",
+    "client": "Gdiscom",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/gdiscom/14-projetos-gdiscom-a.jpg",
+      "/images/cases/gdiscom/14-projetos-gdiscom-b.jpg",
+      "/images/cases/gdiscom/14-projetos-gdiscom-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "gdiscom",
+    "likesCount": 0,
+    "id": "1cbf2ccd-6999-4b3e-bb51-a428c079b551",
+    "created_at": "2026-12-08T11:46:00.000Z"
+  },
+  {
+    "title": "Site JB",
+    "image": "/images/cases/jb/portfolio_sitejb.jpg",
+    "category": "A definir",
+    "client": "Site JB",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/jb/15-projetos-sitejb-a.jpg",
+      "/images/cases/jb/15-projetos-sitejb-b.jpg",
+      "/images/cases/jb/15-projetos-sitejb-c.jpg"
+    ],
+    "video": null,
+    "liveUrl": "jb",
+    "likesCount": 0,
+    "id": "31dc183a-9cc3-4877-bbaf-3e1026c97b98",
+    "created_at": "2026-12-08T11:45:00.000Z"
+  },
+  {
+    "title": "Quiz Cielo",
+    "image": "/images/cases/cielo/portfolio_quizcielo.jpg",
+    "category": "A definir",
+    "client": "Quiz Cielo",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/cielo/home_quiz_cielo.jpg",
+      "/images/cases/cielo/quiz_cielo.jpg"
+    ],
+    "video": null,
+    "liveUrl": "cielo",
+    "likesCount": 0,
+    "id": "42632115-338e-4201-b140-efc12b52e373",
+    "created_at": "2026-12-08T11:44:00.000Z"
+  },
+  {
+    "title": "Emperifa",
+    "image": "/images/cases/emperifa/portfolio_emperifa.jpg",
+    "category": "A definir",
+    "client": "Emperifa",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/emperifa/conteudo_emperifa.jpg",
+      "/images/cases/emperifa/home_emperifa.jpg",
+      "/images/cases/emperifa/servicos_emperifa.jpg"
+    ],
+    "video": null,
+    "liveUrl": "emperifa",
+    "likesCount": 0,
+    "id": "dafbd85f-1833-4582-83c4-4c157d984dcf",
+    "created_at": "2026-12-08T11:43:00.000Z"
+  },
+  {
+    "title": "Imob",
+    "image": "/images/cases/imob/imob_projetos_grande.jpg",
+    "category": "A definir",
+    "client": "Imob",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/imob/header.jpg"
+    ],
+    "video": null,
+    "liveUrl": "imob",
+    "likesCount": 0,
+    "id": "b6c05c41-afc5-4c5e-b938-e9af7cb46745",
+    "created_at": "2026-12-08T11:42:00.000Z"
+  },
+  {
+    "title": "ISA",
+    "image": "/images/cases/isa/portfolio_isa.jpg",
+    "category": "A definir",
+    "client": "ISA",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/isa/faleconosco_isa.jpg",
+      "/images/cases/isa/home_isa.jpg",
+      "/images/cases/isa/porque_mudar_isa.jpg"
+    ],
+    "video": null,
+    "liveUrl": "isa",
+    "likesCount": 0,
+    "id": "72b0fc69-aeae-44c2-8150-1dee57db1604",
+    "created_at": "2026-12-08T11:41:00.000Z"
+  },
+  {
+    "title": "Kokimoto",
+    "image": "/images/cases/kokimoto/kokimoto_projetos_grande.jpg",
+    "category": "A definir",
+    "client": "Kokimoto",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/kokimoto/header.jpg"
+    ],
+    "video": null,
+    "liveUrl": "kokimoto",
+    "likesCount": 0,
+    "id": "6e970bdc-d2d3-4766-aabb-99c2a270c6aa",
+    "created_at": "2026-12-08T11:40:00.000Z"
+  },
+  {
+    "title": "Nova Offshore",
+    "image": "/images/cases/novaoffshore/header.jpg",
+    "category": "A definir",
+    "client": "Nova Offshore",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/novaoffshore/cases-novaoffshore0.jpg",
+      "/images/cases/novaoffshore/cases-novaoffshore1.png",
+      "/images/cases/novaoffshore/cases-novaoffshore2.png",
+      "/images/cases/novaoffshore/novaoffshore1.jpg"
+    ],
+    "video": "/videos/novaoffshore/novaoffshore_cases1.mp4",
+    "liveUrl": "novaoffshore",
+    "likesCount": 0,
+    "id": "e2a1e9eb-44c6-4966-af12-4970282fd200",
+    "created_at": "2026-12-08T11:39:00.000Z"
+  },
+  {
+    "title": "Spetialist",
+    "image": "/images/cases/spetialist/header.jpg",
+    "category": "A definir",
+    "client": "Spetialist",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/spetialist/cases_spetialist_1.jpg",
+      "/images/cases/spetialist/cases_spetialist_2.jpg",
+      "/images/cases/spetialist/cases_spetialist_5.jpg",
+      "/images/cases/spetialist/cases_spetialist_6.jpg",
+      "/images/cases/spetialist/cases_spetialist_7.jpg",
+      "/images/cases/spetialist/cases_spetialist_8.jpg",
+      "/images/cases/spetialist/cases_spetialist_9.png",
+      "/images/cases/spetialist/cases_spetialist_10.png",
+      "/images/cases/spetialist/header12.jpg"
+    ],
+    "video": "/videos/spetialist/spetialist_cases1.mp4",
+    "liveUrl": "spetialist",
+    "likesCount": 0,
+    "id": "8f92e302-8c20-4c1a-8b0a-ab980807e11e",
+    "created_at": "2026-12-08T11:38:00.000Z"
+  },
+  {
+    "title": "Teruya Santo Amaro",
+    "image": "/images/cases/teruya/capa_teruya.jpg",
+    "category": "A definir",
+    "client": "Teruya Santo Amaro",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [],
+    "video": "/videos/teruya/teruya_cases2.mp4",
+    "liveUrl": "teruya",
+    "likesCount": 0,
+    "id": "52fa828b-477a-4eed-bd89-17d2d647b2bc",
+    "created_at": "2026-12-08T11:37:00.000Z"
+  },
+  {
+    "title": "Unitfour",
+    "image": "/images/cases/unitfour/header.jpg",
+    "category": "A definir",
+    "client": "Unitfour",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/unitfour/promo-item-big.jpg",
+      "/images/cases/unitfour/promo-item1.jpg",
+      "/images/cases/unitfour/promo-item2.jpg",
+      "/images/cases/unitfour/promo-item3.jpg",
+      "/images/cases/unitfour/promo-item4.jpg",
+      "/images/cases/unitfour/promo-item5.jpg"
+    ],
+    "video": "/videos/unitfour/unitfour_cases_reels2.mp4",
+    "liveUrl": "unitfour",
+    "likesCount": 0,
+    "id": "223a5851-0b12-40f8-9ac1-e8182c6cc7dd",
+    "created_at": "2026-12-08T11:36:00.000Z"
+  },
+  {
+    "title": "Venâncio",
+    "image": "/images/cases/venancio/portfolio_venancio.jpg",
+    "category": "A definir",
+    "client": "Venâncio",
+    "description": "Descrição a preencher.",
+    "role": "",
+    "year": 0,
+    "technologies": [],
+    "detailImages": [
+      "/images/cases/venancio/home_venancio.jpg"
+    ],
+    "video": null,
+    "liveUrl": "venancio",
+    "likesCount": 0,
+    "id": "0de96a02-0d86-4c7f-8425-fbdc7d5529b5",
+    "created_at": "2026-12-08T11:35:00.000Z"
+  }
+]
