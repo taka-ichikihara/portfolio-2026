@@ -1,0 +1,15 @@
+# deps / build
+node_modules/
+dist/
+
+# env (não usado mais, mas pode conter chaves antigas)
+.env
+.env.*
+
+# temp / ferramentas
+*.tmp
+*.log
+.playwright-mcp/
+.vscode/
+.DS_Store
+Thumbs.db
