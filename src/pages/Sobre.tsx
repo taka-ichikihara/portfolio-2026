@@ -90,7 +90,7 @@ const Sobre: React.FC = () => {
             <p className="text-xl text-gray-400 mb-6">Desenvolvedor Front-End | Full Stack</p>
             
             <p className="text-gray-300  leading-relaxed">
-            Desenvolvedor Front-End/Full Stack com 17+ anos de experiência em criação de interfaces web responsivas e sistemas com WordPress, React, Next.JS, Node.js e ferramentas modernas de IA. Experiência com campanhas digitais, análise de dados e otimização de performance em projetos para agências, e-commerces e startups.
+            Desenvolvedor Front-End/Full Stack com 10+ anos de experiência em criação de interfaces web responsivas e sistemas com WordPress, React, Next.JS, Node.js e ferramentas modernas de IA. Experiência com campanhas digitais, análise de dados e otimização de performance em projetos para agências, e-commerces e startups.
             </p>
             <p className="text-gray-300 mb-8 leading-relaxed">
             Experiência prática com tráfego pago, Google Ads, Meta Ads, Google Analytics, Search Console e automações com ferramentas de IA (n8n, Zapier, Make, Lovable, Framer etc.).
@@ -107,7 +107,7 @@ const Sobre: React.FC = () => {
               </div>
               <div className="flex items-center gap-3">
                 <Award className="text-red-600" size={20} />
-                <span>17+ anos de experiência</span>
+                <span>10+ anos de experiência</span>
               </div>
             </div>
           </div>
