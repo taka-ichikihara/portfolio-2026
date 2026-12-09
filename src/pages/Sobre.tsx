@@ -73,13 +73,13 @@ const Sobre: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center mb-20">
           <div className="order-2 md:order-1">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">Sobre</h1>
-            <p className="text-xl text-gray-400 mb-6">Programador Front-end | Especialista em Low Code e No Code</p>
+            <p className="text-xl text-gray-400 mb-6">Desenvolvedor Front-End | Full Stack</p>
             
             <p className="text-gray-300  leading-relaxed">
-            Sou um profissional apaixonado por criar experiências digitais impactantes, unindo estratégias de marketing eficazes à construção de soluções web inovadoras. Com mais de 8 anos de experiência na indústria digital, minha jornada evoluiu para o desenvolvimento low-code/no-code, utilizando tecnologias avançadas para criar aplicações web ágeis, escaláveis e centradas no usuário.
+            Desenvolvedor Front-End/Full Stack com 17+ anos de experiência em criação de interfaces web responsivas e sistemas com WordPress, React, Next.JS, Node.js e ferramentas modernas de IA. Experiência com campanhas digitais, análise de dados e otimização de performance em projetos para agências, e-commerces e startups.
             </p>
             <p className="text-gray-300 mb-8 leading-relaxed">
-            Para otimizar meu tempo e potencializar resultados, integro ferramentas de inteligência artificial ao meu fluxo de trabalho, aumentando a eficiência, a criatividade e a precisão em cada projeto. Minha missão é ajudar empresas a simplificar processos, acelerar o time-to-market e entregar produtos digitais que transformam ideias em soluções de alto impacto e valor.
+            Experiência prática com tráfego pago, Google Ads, Meta Ads, Google Analytics, Search Console e automações com ferramentas de IA (n8n, Zapier, Make, Lovable, Framer etc.).
             </p>
             
             <div className="flex flex-col space-y-4">
@@ -93,7 +93,7 @@ const Sobre: React.FC = () => {
               </div>
               <div className="flex items-center gap-3">
                 <Award className="text-red-600" size={20} />
-                <span>8+ anos de experiência</span>
+                <span>17+ anos de experiência</span>
               </div>
             </div>
           </div>
