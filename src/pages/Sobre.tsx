@@ -3,7 +3,21 @@ import { Calendar, MapPin, Award, Briefcase, Code, Palette, LineChart } from 'lu
 
 const Sobre: React.FC = () => {
   // Dados de experiência profissional
-  const experiencias = [
+  const experiencias: { empresa: string; cargo: string; periodo: string; descricao: string; itens?: string[] }[] = [
+    {
+      empresa: "Agência Tagawa",
+      cargo: "Programador Front-end",
+      periodo: "Jul 2025 - Nov 2026 · Temporário · Remoto",
+      descricao: "",
+      itens: [
+        "Criação e manutenção de sites e aplicações web",
+        "Implementação de interfaces responsivas com HTML, CSS e JavaScript",
+        "Desenvolvimento de funcionalidades em frameworks modernos (React, Vue, Angular)",
+        "Testes e correções de bugs",
+        "Colaboração com as equipes de design e produto para entregar uma boa experiência ao usuário",
+        "Participação em reuniões de planejamento e revisões técnicas",
+      ],
+    },
     {
       empresa: "Agência Yuppies" ,
       cargo: "CEO",
@@ -166,7 +180,14 @@ const Sobre: React.FC = () => {
                   <div className={`md:w-1/2 pl-8 ${
                     index % 2 === 0 ? 'md:pl-12 md:pr-0' : 'md:pl-12'
                   }`}>
-                    <p className="text-gray-300">{exp.descricao}</p>
+                    {exp.descricao && <p className="text-gray-300">{exp.descricao}</p>}
+                    {exp.itens && (
+                      <ul className="list-disc pl-5 space-y-1 text-gray-300">
+                        {exp.itens.map((item) => (
+                          <li key={item}>{item}</li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 </div>
               ))}
