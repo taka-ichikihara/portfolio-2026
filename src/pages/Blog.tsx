@@ -30,17 +30,20 @@ const Blog: React.FC = () => {
   };
 
   if (loading) {
-    return <div>Carregando posts...</div>;
+    return <div className="bg-black text-white min-h-screen pt-32 text-center text-gray-400">Carregando posts...</div>;
   }
 
   if (error) {
-    return <div className="text-red-500">{error}</div>;
+    return <div className="bg-black min-h-screen pt-32 text-center text-red-500">{error}</div>;
   }
 
   return (
     <div className="bg-black text-white min-h-screen mt-16 pt-6">
       <div className="container max-w-3xl mt-5 mx-auto text-left mb-16">
         <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">Blog de Tecnologia</h1>
+        {posts.length === 0 && (
+          <p className="text-center text-gray-400 mt-10">Nenhum post publicado ainda. Em breve, novos conteúdos por aqui.</p>
+        )}
         <div className="grid grid-cols-1 gap-4">
           {posts.map((post) => (
             <div key={post.id} className="bg-gray-900 rounded-lg shadow-md p-4">
